@@ -1,0 +1,19 @@
+# Sekrety — NIGDY nie commitować kluczy API
+.streamlit/secrets.toml
+
+# Wirtualne środowisko
+env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Wgrane dokumenty użytkownika
+data/uploaded_pdfs/
+
+# System
+.DS_Store
